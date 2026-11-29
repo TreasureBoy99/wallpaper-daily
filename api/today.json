@@ -1,12 +1,15 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T09:43:10.815274Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T09:45:55.389399Z",
   "categories": {
     "bing": {
-      "title": "跨越时光的桥梁",
-      "url": "https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_1920x1080.jpg"
+      "title": "掠过海面",
+      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg"
     },
-    "desktop": null,
+    "desktop": {
+      "title": "一径浓荫望尽千帆",
+      "url": "https://cdn.jsdelivr.net/gh/IT-NuanxinPro/nuanXinProPic@latest/wallpaper/desktop/插画/场景/2025-12-24_35648.jpg"
+    },
     "mobile": {
       "title": "星月轻摇柔软的童梦",
       "url": "https://cdn.jsdelivr.net/gh/IT-NuanxinPro/nuanXinProPic@latest/wallpaper/mobile/IP形象/卡通角色/微信图片_2026-11-16_193650_536.png"
