@@ -1,12 +1,15 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T09:48:03.570320Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T10:54:14.288154Z",
   "categories": {
     "bing": {
-      "title": "童话般的全景",
-      "url": "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg"
+      "title": "冬日的静谧雪境",
+      "url": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg"
     },
-    "desktop": null,
+    "desktop": {
+      "title": "一柄团扇半窗花影",
+      "url": "https://cdn.jsdelivr.net/gh/IT-NuanxinPro/nuanXinProPic@latest/wallpaper/desktop/人像/国风/2025-08-28_37946.jpg"
+    },
     "mobile": {
       "title": "星月轻摇柔软的童梦",
       "url": "https://cdn.jsdelivr.net/gh/IT-NuanxinPro/nuanXinProPic@latest/wallpaper/mobile/IP形象/卡通角色/微信图片_2026-11-16_193650_536.png"
